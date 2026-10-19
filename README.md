@@ -119,7 +119,7 @@ Replace the URL with the actual address of your running backend when necessary.
 From the backend directory, use the startup command specified by your project's FastAPI setup. For example, if the backend entry point is `main.py` and it exposes `app`:
 
 ```bash
-uvicorn main:app --reload --port 8000
+python -m uvicorn backend.main:app --reload --port 8000
 ```
 
 ### 2. Start the Streamlit dashboard
