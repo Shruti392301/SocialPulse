@@ -28,7 +28,7 @@ REQUEST_TIMEOUT = (4, 25)
 ICON_PATH = os.path.join(os.path.dirname(__file__), "social_sense_icon.jpg")
 
 st.set_page_config(
-    page_title="Social Sense | Engagement Intelligence",
+    page_title="SocialPulse | Engagement Intelligence",
 
     page_icon=ICON_PATH,
     layout="wide",
@@ -264,7 +264,7 @@ def go_to_analyzer() -> None:
 with st.sidebar:
     if os.path.exists(ICON_PATH):
         st.image(ICON_PATH, width=108)
-    st.markdown('<div class="brand-title">Social Sense</div><div class="brand-subtitle">Engagement intelligence</div>', unsafe_allow_html=True)
+    st.markdown('<div class="brand-title">SocialPulse</div><div class="brand-subtitle">Engagement intelligence</div>', unsafe_allow_html=True)
     st.divider()
     selected_page = st.radio(
         "Navigation",
@@ -285,7 +285,7 @@ if page == "Home":
         """
         <div class="hero">
           <div class="eyebrow">SOCIAL MEDIA ENGAGEMENT INTELLIGENCE</div>
-          <h1>Social Sense</h1>
+          <h1>SocialPulse</h1>
           <h3 style="font-weight:500; margin-top:8px;">Understand what makes content perform.</h3>
           <p class="muted">Explore engagement, audience sentiment, virality and historical content patterns in one workspace.</p>
           <span class="pill">Analytics</span><span class="pill">Audience insights</span><span class="pill">Content strategy</span>
@@ -846,4 +846,4 @@ elif page == "Content Recommendations":
     )
 
 st.markdown("---")
-st.caption("Social Sense · Data-driven engagement intelligence")
+st.caption("SocialPulse · Data-driven engagement intelligence")
